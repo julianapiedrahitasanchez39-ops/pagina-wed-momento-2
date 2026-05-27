@@ -3,13 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <title>Master Cursos</title>
+
     <link rel="stylesheet" href="estilos.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
 </head>
 <body>
 
 <header>
     <h1>Master Cursos</h1>
-    <nav>
+    <nav class="menu">
         <a href="index.html">Inicio</a>
         <a href="registro.html">Registro</a>
         <a href="contacto.html">Contacto</a>
@@ -18,66 +24,104 @@
 </header>
 
 <main>
-    <section>
-            <h2>Bienvenid@s</h2>
-            <p>Bienvenidos a master cursos, una plataforma de cursos online diseñada para ayudar
+
+
+    <section class="bienvenida">
+            <h2>Bienvenidos</h2>
+    
+            <p>
+                Plataforma de cursos online diseñada para ayudar
                 a las personas aprender nuevas habilidades desde casa.
                 Nuestro objetivo es ofrecer educacion accesible para todos, con cursos de programacion,
-                diseño web, marketing digital y muchas areas mas.</p>
+                diseño wed, marketing digital y muchas areas mas.
+            </p>
+            
+            <img src="cursos.onl.webp" height="200px" width="250PX">
+    </section>
+    
+    <section class="beneficios">
 
-                <img src="cursos.onl.webp" height="200px" width="250PX">
-            <h2>¿Por qué estudiar con nosotros</h2>
-            <ol>
-                <li>Aprende desde casa</li>
-                <li>Profesores con experiencia</li>
-                <li>Cursos fáciles de entender</li>
-                <li>Aprende a tu propio ritmo</li>
-                
-            </ol>
-        </section>
-        <section>
-            <h2>Cursos:</h2>
-            <ul>
-                <li>HTML</li>
-                <li>Pyton</li>
-                <li>Diseño Wed</li>
-                <li>Marketing Digital</li>
-                <li>Excel</li>
-            </ul>
-        </section>
-        <table border ="1">
-            <tr>
-                <th>Curso</th>
-                <th>Duración</th>
-                <th>Nivel</th>
+    <h2>¿Por qué estudiar con nosotros?</h2>
 
-            </tr>
-            <tr>
-                <td>HTML</td>
-                <td>4 semanas</td>
-                <td>Básico</td>
-            </tr>
-            <tr>
-                <td>Python</td>
-                <td>6 semanas</td>
-                <td>Intermedio</td>
-            </tr>
-            <tr>
-                <td>Diseño wed</td>
-                <td>5 semanas</td>
-                <td>Básico</td>
-            </tr>
-            <tr>
-                <td>Marketing digital</td>
-                <td>4 semanas</td>
-                <td>Básico</td>
-            </tr>
-            <tr>
-                <td>Excel</td>
-                <td>3 semanas</td>
-                <td>Básico</td>
-            </tr>
-        </table>
+    <ul>
+
+        <li>Aprende desde casa</li>
+
+        <li>Profesores con experiencia</li>
+
+        <li>Cursos fáciles</li>
+
+        <li>Aprende a tu ritmo</li>
+
+    </ul>
+
+    </section>
+
+     <section class="bg-blue-100 p-8 rounded-3xl shadow-xl text-center m-10">
+
+    <h2 class="text-4xl font-bold text-blue-800">
+        Cursos Destacados
+    </h2>
+
+    <p class="mt-3 text-gray-700">
+        Aprende programación y diseño desde cualquier lugar.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+
+        <div class="bg-white p-5 rounded-xl shadow-md hover:scale-105 transition">
+            HTML y CSS
+        </div>
+
+        <div class="bg-white p-5 rounded-xl shadow-md hover:scale-105 transition">
+            Python
+        </div>
+
+        <div class="bg-white p-5 rounded-xl shadow-md hover:scale-105 transition">
+            Marketing Digital
+        </div>
+
+    </div>
+
+    </section>
+     
+    <section class="tabla-cursos">
+
+    <h2>Cursos disponibles</h2>
+
+    <table>
+
+        <tr>
+
+            <th>Curso</th>
+
+            <th>Duración</th>
+
+            <th>Nivel</th>
+
+        </tr>
+
+        <tr>
+
+            <td>HTML</td>
+
+            <td>4 semanas</td>
+
+            <td>Básico</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Python</td>
+
+            <td>6 semanas</td>
+
+            <td>Intermedio</td>
+
+        </tr>
+
+    </table>  
         <section>
             <h2>Video introductorio</h2>
             <p>Mira este video para conocer los beneficios y aprendizajes que trae estudiar en linea.</p>
@@ -87,6 +131,7 @@
             picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
             </iframe>
         </section>
+
 </main>
 
 <footer>
